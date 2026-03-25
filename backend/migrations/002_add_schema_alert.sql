@@ -1,0 +1,2 @@
+ALTER TABLE event_types ADD COLUMN IF NOT EXISTS schema_fields JSONB DEFAULT '[]';
+ALTER TABLE event_types ADD COLUMN IF NOT EXISTS alert_template JSONB DEFAULT '{}';
